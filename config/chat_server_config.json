@@ -1,0 +1,7 @@
+{
+    "api_server_port": 5015,
+    "prometheus_port": 5017,
+    "model": "/data/models/huggingface/models--Efficient-Large-Model--VILA1.5-13b/snapshots/9c8575753b9376c86289b39cc839295c9899a753",
+    "log_level": "INFO",
+    "print_stats": true
+}
